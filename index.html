@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>BTVN Buoi 10 - Refactor code thanh 3-4 function</title>
+</head>
+<body>
+<h1>BTVN Buoi 10 - Refactor code thanh 3-4 function</h1>
+<pre id="ket-qua"></pre>
+<script>
+const gocLog = console.log;
+console.log = function (...args) {
+  gocLog(...args);
+  document.getElementById("ket-qua").textContent += args.join(" ") + "\n";
+};
+</script>
+<script src="bai-10-refactor-don-hang.js"></script>
+</body>
+</html>
